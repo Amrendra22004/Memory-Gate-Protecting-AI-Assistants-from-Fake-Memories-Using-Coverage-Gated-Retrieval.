@@ -1,6 +1,6 @@
 # Memory Gate: Keeping an AI's Memory Safe from Fake Notes
 
-> **In one sentence:** an AI assistant remembers things from past chats, and this project stops it from believing *fake* notes that someone has slipped into that memory.
+> An AI assistant remembers things from past chats, and this project stops it from believing *fake* notes that someone has slipped into that memory.
 
 ---
 
