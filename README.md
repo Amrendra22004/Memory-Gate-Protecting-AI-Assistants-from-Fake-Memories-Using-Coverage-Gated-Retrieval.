@@ -161,7 +161,6 @@ We want to be honest about what this project does **not** show:
 
 - Data: **LoCoMo** by Snap Research. Please check its own licence; the data is **not** included in this repo.
 - Models: Qwen2.5 (Qwen team), MiniLM embedding and cross-encoder models (sentence-transformers). Please check each model's licence.
-- Code and results in this repo: [MIT License](LICENSE).
 
 ---
 
