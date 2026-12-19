@@ -1,0 +1,9 @@
+retriever,split,k,recall
+dense,dev,8,0.54
+dense,dev,20,0.68
+dense,test,8,0.5458937198067633
+dense,test,20,0.7004830917874396
+hybrid,dev,8,0.88
+hybrid,dev,20,0.94
+hybrid,test,8,0.8743961352657005
+hybrid,test,20,0.8985507246376812
