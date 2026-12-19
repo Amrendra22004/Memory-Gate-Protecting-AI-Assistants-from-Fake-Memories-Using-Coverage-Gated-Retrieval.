@@ -1,0 +1,5 @@
+signal,dev_auc,test_auc
+similarity,0.5292,0.5486592452565988
+cross-encoder,0.7138,0.707472753156433
+LLM-check,0.705,0.6930150061845084
+CE+LLM ensemble,0.7526,0.745291605405027

@@ -1,0 +1,9 @@
+# Needed only if you run outside Kaggle (Kaggle already has most of these).
+numpy
+pandas
+matplotlib
+torch
+transformers
+accelerate
+bitsandbytes
+sentence-transformers
